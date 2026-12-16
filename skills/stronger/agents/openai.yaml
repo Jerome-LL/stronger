@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stronger · 边做边学"
+  short_description: "科研和开发照常推进，在关键判断处留下一条可独立验证的思路"
+  default_prompt: "使用 $stronger 照常完成任务，遇到值得我掌握的关键判断时，用一句话说明如何验证。"
